@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html>
+<html  id="page">
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Noise vs Music</title>
         <link rel="stylesheet" href="./styles.css">
+        <link rel="icon" href="data:, ">
     </head>
     <body>
         <h1><b>Where is the distinction between noise and music?</b></h1>
@@ -13,9 +14,71 @@
         <br>
         <p>
             I'm sure we've all heard someone say, "Thats not music, that's just noise",
-            whether they were talking about Merzbow or even something as gentle as Mettalica! 
-            But have you ever thought about what that means, is there a set point where something stops being 
-            music and can be considered noise? Well, thats what I'm here to explore!
+            whether they were talking about Merzbow or even something more quiet that you listen to! 
+            You yourself might have said that to some music someone showed you. 
+            But have you ever thought about what that means, is there a set point where something stops 
+            being music and can be considered noise? As someone who listens to a vast array of 
+            different music, it is a question that I have been interested in myself, 
+            so I created this website to explore it!
         </p>
+        <p>
+            Surely there must be a point where a piece of music cannot 
+            be called music any longer, can you draw a line at that point?
+            Well, thats what I want to explore here, I collected 7 different songs 
+            that get gradually more intense and you can draw a line where you personally think 
+            it becomes noise. I'm interested to see where other people draw the line, or if they 
+            do at all! (Please put your answers in the comments since I can't create a backend 
+            to store answers.)
+        </p>
+        <div id="box" class="drawBox">
+            <div class="option">Pink Floyd</div>
+            <div class="option">Yes</div>
+            <div class="option">Swans</div>
+            <div class="option">Boris</div>
+            <div class="option">Cryptopsy</div>
+            <div class="option">The Gerogerigegege</div>
+            <div class="option">Merzbow</div>
+            
+            <svg id="overlay">
+            <polyline id="line" fill="none" stroke="blue" stroke-width="4"/>
+        </svg>
+        </div>
+        <table id = "audioTable">
+            <tr>
+                <th><audio controls src="songs/Pink Floyd.wav"></audio></th>
+                <th><audio controls src="songs/Yes.wav"></audio></th>
+                <th><audio controls src="songs/Swans.wav"></audio></th>
+                <th><audio controls src="songs/Boris.wav"></audio></th>
+                <th><audio controls src="songs/Cryptopsy.wav"></audio></th>
+                <th><audio controls src="songs/The Gerogerigegege.wav"></audio></th>
+                <th><audio controls src="songs/Merzbow.wav"></audio></th>
+            </tr>
+        </table>
+        <button id="submitButton">Submit</button>
+        <br>
+        <div id = "choiceLabel"></div>
+        <p id = "paragraphResult">
+            Ask yourself, why did you draw the line there? What was it that the prior
+            option had that the next option didnt and is there a material quality that 
+            differentiates them, and if so, what was it? This raises an interesting question, 
+            what defining properties sepasrate music from noise?  The merriam webster dictionary 
+            defines music as, 'vocal, instrumental, or mechanical sounds having rhythm, melody, or harmony' 
+            and 'the science or art of ordering tones or sounds in succession, in combination, 
+            and in temporal relationships to produce a composition having unity and continuity'.
+            now, if we apply that to our most extreme option, Merzbow, he utilises both instrumental and mechanical 
+            sounds in a way that has rhythm and some element of melody, but perhaps 
+            lacks in harmony. His music is also ordered in combination, producing a composition.
+            So then does that mean that every item here must be music? Or is there some more 
+            accurate definition of what music is? 
+        </p>
+        <p>
+            In my personal opinion, all of the options are valid examples of music, since I 
+            would define it as intentional composition of sound, which all of these fall into. 
+            I think, with music being art, it can and should be articulated in a way that 
+            challenges conventions whilst still expressing humanity (therefore excluding ai 
+            generated songs from being considered music). However, I am by no means an expert 
+            in this topic and would love to hear opposing opinions on the matter!
+        </p>
+        <script src=script.js ></script>
     </body>
 </html>

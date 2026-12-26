@@ -26,12 +26,63 @@ h3 {
   src: url(splendid-66.regular.ttf);
 }
 
-img {
+.img {
     max-width: 25%;
     display: block;
     margin: 0 auto;
 }
+
 p {
-    padding: 0 15rem;
-    font-size: 16px;
+    padding: 0 25rem;
+    font-size: 28px;
+}
+.drawBox {
+    user-select:none;
+    touch-action: none;
+    width: 1000px;
+    height: 200px;
+    border: 5px solid black;
+    background-color: rgb(222, 247, 255);
+    display: flex;
+    margin: 0 auto;
+    position: relative;
+}
+#overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+.option {
+    flex: 1;
+    font-size: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+button {
+    display: block;
+    margin:0 auto;
+    width: 128px;
+    height: 48px;
+    font-size: 20px;
+}
+
+#choiceLabel {
+    text-align: center;
+    font-size: 24px;
+}
+
+#audioTable {
+    width: 1000px;
+    height: 150px;
+    margin: 0 auto;
+}
+tr {
+    padding: 4px;
+}
+audio{
+    width: 100%;
+    height: 40px;
 }
